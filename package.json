@@ -1,0 +1,24 @@
+{
+  "name": "nutrisales-ai-crm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NutriSales AI CRM - 食品添加剂外贸团队的 AI 驱动 CRM 前端（React + TypeScript + Vite）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react-swc": "^3.7.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.8"
+  }
+}
+
+

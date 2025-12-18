@@ -1,0 +1,25 @@
+{
+  // TypeScript 编译配置文件
+  // 不需要完全看懂，只要知道：它告诉 TypeScript 如何检查和编译代码
+  "compilerOptions": {
+    "target": "ESNext",               // 编译后的 JS 目标版本（现代浏览器）
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,                   // 是否开启严格模式（true 更安全）
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx"                // 告诉 TS：JSX 语法使用 React
+  },
+  "include": ["src"],
+  "references": []
+}
+
+
